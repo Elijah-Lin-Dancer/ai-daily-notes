@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Notes · 知识地图</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 48px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    background: #f8fafc;
+    color: #111827;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  .lead { color: #6b7280; font-size: 14px; margin: 0 0 20px; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 8px;
+    overflow: auto;
+  }
+  svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+  .links { margin-top: 22px; font-size: 14px; }
+  .links a { color: #2563eb; }
+  .links li { margin: 4px 0; }
+  footer { margin-top: 28px; color: #9ca3af; font-size: 12px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f1115; color: #e5e7eb; }
+    .lead { color: #9ca3af; }
+    .card { background: #111827; border-color: #374151; }
+    .links a { color: #93c5fd; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI 知识地图</h1>
+  <p class="lead">每天学一个 AI 小知识，从零基础按知识树往下走。点击图上的节点，打开对应笔记。</p>
+
+  <div class="card">
+    <svg role="img" aria-label="AI 知识地图：什么是大模型 → 参数 / 注意力层 / Token；参数 → MoE → 路由" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" width="720" height="560">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+        </marker>
+        <style>
+          .name{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:15px;font-weight:600}
+          .date{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:11px}
+          .title{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:21px;font-weight:700;fill:#111827}
+          .sub{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:12px;fill:#6b7280}
+          .leg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:12px;fill:#4b5563}
+          .edge{stroke:#94a3b8;stroke-width:1.8;fill:none;marker-end:url(#arr)}
+          .edge-dash{stroke:#94a3b8;stroke-width:1.8;fill:none;stroke-dasharray:5 5;marker-end:url(#arr)}
+          .box-today{fill:#fef3c7;stroke:#f59e0b;stroke-width:1.5}
+          .box-planned{fill:#f9fafb;stroke:#9ca3af;stroke-width:1.5;stroke-dasharray:5 5}
+          .box-learned{fill:#d1fae5;stroke:#10b981;stroke-width:1.5}
+        </style>
+      </defs>
+
+      <rect x="0" y="0" width="720" height="560" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+      <text class="title" x="40" y="52">AI 知识地图</text>
+      <text class="sub" x="40" y="74">节点 = 概念 · 第二行 = 学习日期 · 实线 = 前置依赖 · 虚线 = 相关/延伸</text>
+      <text class="sub" x="680" y="52" text-anchor="end">第 01 期 · 2026-12-27</text>
+
+      <path class="edge" d="M330 158 C 290 178 180 172 130 193"/>
+      <path class="edge" d="M360 158 V193"/>
+      <path class="edge" d="M390 158 C 430 178 540 172 590 193"/>
+      <path class="edge" d="M130 254 V303"/>
+      <path class="edge" d="M130 364 V413"/>
+      <path class="edge-dash" d="M272 225 C 240 236 232 300 218 333"/>
+
+      <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/01-什么是大模型.md">
+        <g>
+          <rect class="box-today" x="272" y="100" width="176" height="58" rx="10"/>
+          <text class="name" x="360" y="126" text-anchor="middle" fill="#78350f">什么是大模型</text>
+          <text class="date" x="360" y="145" text-anchor="middle" fill="#92400e">2026-12-27</text>
+        </g>
+      </a>
+
+      <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+        <g>
+          <rect class="box-today" x="42" y="196" width="176" height="58" rx="10"/>
+          <text class="name" x="130" y="222" text-anchor="middle" fill="#78350f">参数 / 权重 / 偏置</text>
+          <text class="date" x="130" y="241" text-anchor="middle" fill="#92400e">2026-12-27</text>
+        </g>
+      </a>
+
+      <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+        <g>
+          <rect class="box-today" x="272" y="196" width="176" height="58" rx="10"/>
+          <text class="name" x="360" y="222" text-anchor="middle" fill="#78350f">注意力层 Attention</text>
+          <text class="date" x="360" y="241" text-anchor="middle" fill="#92400e">2026-12-27</text>
+        </g>
+      </a>
+
+      <g>
+        <rect class="box-planned" x="502" y="196" width="176" height="58" rx="10"/>
+        <text class="name" x="590" y="222" text-anchor="middle" fill="#6b7280">Token</text>
+        <text class="date" x="590" y="241" text-anchor="middle" fill="#9ca3af">2026-12-28 · 待学</text>
+      </g>
+
+      <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+        <g>
+          <rect class="box-today" x="42" y="306" width="176" height="58" rx="10"/>
+          <text class="name" x="130" y="332" text-anchor="middle" fill="#78350f">MoE 混合专家</text>
+          <text class="date" x="130" y="351" text-anchor="middle" fill="#92400e">2026-12-27</text>
+        </g>
+      </a>
+
+      <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+        <g>
+          <rect class="box-today" x="42" y="416" width="176" height="58" rx="10"/>
+          <text class="name" x="130" y="442" text-anchor="middle" fill="#78350f">路由 Router</text>
+          <text class="date" x="130" y="461" text-anchor="middle" fill="#92400e">2026-12-27</text>
+        </g>
+      </a>
+
+      <rect x="42" y="497" width="14" height="14" rx="3" class="box-today"/>
+      <text class="leg" x="62" y="509">今日新学</text>
+      <rect x="140" y="497" width="14" height="14" rx="3" class="box-learned"/>
+      <text class="leg" x="160" y="509">已学</text>
+      <rect x="212" y="497" width="14" height="14" rx="3" class="box-planned"/>
+      <text class="leg" x="232" y="509">计划中（只画下一篇）</text>
+
+      <line x1="42" y1="530" x2="86" y2="530" class="edge"/>
+      <text class="leg" x="96" y="534">前置依赖</text>
+      <line x1="176" y1="530" x2="220" y2="530" class="edge-dash"/>
+      <text class="leg" x="230" y="534">相关 / 延伸</text>
+      <text class="leg" x="680" y="534" text-anchor="end">点击节点跳转（Pages / 本地）</text>
+    </svg>
+  </div>
+
+  <div class="links">
+    <ul>
+      <li><a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes">仓库首页 · README</a></li>
+      <li><a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/README.md">2026-12-27 · 第 01 期：什么是大模型</a></li>
+      <li><a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/progress.md">学习进度</a> · <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/RULES.md">仓库规矩</a></li>
+    </ul>
+  </div>
+  <footer>每天 10:00（Asia/Shanghai）更新 · 节点 = 概念，颜色 = 进度</footer>
+</div>
+</body>
+</html>
