@@ -27,12 +27,12 @@
 
 ```
 ai-daily-notes/
-├── README.md              # 本文件：简介 + 知识地图 + 日期索引
-├── RULES.md               # 仓库规矩（结构 / 命名 / 知识图 / 流程）
-├── progress.md            # 学习进度（已覆盖概念清单）
-├── knowledge-graph.md     # 知识架构图 · Mermaid 源
-├── knowledge-graph.svg    # 知识架构图 · SVG（本页封面图）
-├── docs/index.html        # GitHub Pages：可点击的知识地图
+├── README.md              # 本文件：仓库简介 + 知识地图 + 全部日期索引表
+├── RULES.md               # 仓库规矩：目录结构、文件命名、笔记格式、知识图规则、每日流程
+├── progress.md            # 学习进度：已覆盖的概念清单 + 下一篇计划（避免重复讲）
+├── knowledge-graph.md     # 知识架构图 · Mermaid 源码：节点 = 概念，GitHub 上直接渲染
+├── knowledge-graph.svg    # 知识架构图 · SVG 版：本页封面图，节点可点击（Pages / 本地）
+├── docs/index.html        # GitHub Pages 入口：可点击的知识地图页面
 └── 每日知识入口/
     ├── README.md          # 入口页：最新一期 + 按月索引
     └── 2026-12/
