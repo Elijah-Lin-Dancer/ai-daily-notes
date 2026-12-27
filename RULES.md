@@ -10,10 +10,10 @@ ai-daily-notes/
 ├── RULES.md               # 本文件：仓库规矩
 ├── progress.md            # 学习进度（已覆盖概念清单）
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源（GitHub 直接渲染）
-├── knowledge-graph.svg    # 知识架构图 · SVG（README 封面图 / Pages 用）
+├── knowledge-graph.svg    # 知识架构图 · SVG（README 封面图 / 本地可点击地图）
 ├── .gitignore
 ├── docs/
-│   └── index.html         # GitHub Pages：可点击的知识地图
+│   └── index.html         # 本地可点击的知识地图（Pages 已关闭）
 └── 每日知识入口/
     ├── README.md          # 入口页：最新一期 + 按月索引表
     └── YYYY-MM/
@@ -90,7 +90,7 @@ ai-daily-notes/
 1. 每天只**新增节点和边**，不删旧节点、不改旧节点位置。
 2. 同一个概念再次被讲到：**不建新节点**，只从新节点连边指向它。
 3. `knowledge-graph.md`（Mermaid）、`knowledge-graph.svg`、`docs/index.html` 里内联的 SVG **三处节点、边完全一致**，改一处必须改另外两处。
-4. SVG 里每个已学节点用 `<a href="...">` 包住，可点击跳转。HTML/SVG 内的链接用 GitHub 绝对地址（`https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/YYYY-MM/YYYY-MM-DD/...`），因为 Pages 不渲染 .md；Markdown 里的链接一律用**相对路径**。
+4. SVG 里每个已学节点用 `<a href="...">` 包住，可点击跳转。HTML/SVG 内的链接用 GitHub 绝对地址（`https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/YYYY-MM/YYYY-MM-DD/...`），因为 HTML/SVG 页面不渲染 .md；Markdown 里的链接一律用**相对路径**。
 5. 图例写在 `knowledge-graph.md` 与 README 里（颜色、线型含义）。
 
 ## 7. 每天的标准流程（做完才提交）

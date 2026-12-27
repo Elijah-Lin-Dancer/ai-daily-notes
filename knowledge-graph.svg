@@ -94,5 +94,5 @@
   <text class="leg" x="96" y="534">前置依赖</text>
   <line x1="176" y1="530" x2="220" y2="530" class="edge-dash"/>
   <text class="leg" x="230" y="534">相关 / 延伸</text>
-  <text class="leg" x="680" y="534" text-anchor="end">点击节点跳转（Pages / 本地）</text>
+  <text class="leg" x="680" y="534" text-anchor="end">点击节点跳转（本地打开 index.html）</text>
 </svg>
