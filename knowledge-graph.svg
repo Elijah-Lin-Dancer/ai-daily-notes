@@ -31,7 +31,7 @@
   <path class="edge-dash" d="M272 225 C 240 236 232 300 218 333"/>
 
   <!-- n_llm -->
-  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/01-什么是大模型.md">
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
       <rect class="box-today" x="272" y="100" width="176" height="58" rx="10"/>
       <text class="name" x="360" y="126" text-anchor="middle" fill="#78350f">什么是大模型</text>
@@ -40,7 +40,7 @@
   </a>
 
   <!-- n_param -->
-  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/02-番外-参数与MoE与注意力.md">
     <g>
       <rect class="box-today" x="42" y="196" width="176" height="58" rx="10"/>
       <text class="name" x="130" y="222" text-anchor="middle" fill="#78350f">参数 / 权重 / 偏置</text>
@@ -49,7 +49,7 @@
   </a>
 
   <!-- n_attn -->
-  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/02-番外-参数与MoE与注意力.md">
     <g>
       <rect class="box-today" x="272" y="196" width="176" height="58" rx="10"/>
       <text class="name" x="360" y="222" text-anchor="middle" fill="#78350f">注意力层 Attention</text>
@@ -65,7 +65,7 @@
   </g>
 
   <!-- n_moe -->
-  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/02-番外-参数与MoE与注意力.md">
     <g>
       <rect class="box-today" x="42" y="306" width="176" height="58" rx="10"/>
       <text class="name" x="130" y="332" text-anchor="middle" fill="#78350f">MoE 混合专家</text>
@@ -74,7 +74,7 @@
   </a>
 
   <!-- n_router -->
-  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/daily/2026-12-27/02-番外-参数与MoE与注意力.md">
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/02-番外-参数与MoE与注意力.md">
     <g>
       <rect class="box-today" x="42" y="416" width="176" height="58" rx="10"/>
       <text class="name" x="130" y="442" text-anchor="middle" fill="#78350f">路由 Router</text>

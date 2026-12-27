@@ -12,13 +12,13 @@
 
 | 日期 | 主题 | 关键词 | 链接 |
 |---|---|---|---|
-| 2026-12-27 | 第 01 期 · 什么是大模型（含番外） | 大模型 · 参数 · MoE · 路由 · 注意力层 | [进入](daily/2026-12-27/README.md) |
+| 2026-12-27 | 第 01 期 · 什么是大模型（含番外） | 大模型 · 参数 · MoE · 路由 · 注意力层 | [进入](每日知识入口/2026-12/2026-12-27/README.md) |
 
 ## 怎么用这个仓库
 
 | 你想…… | 去哪 |
 |---|---|
-| 逐期读笔记 | 上面的日期索引，或 [`daily/`](daily/) |
+| 逐期读笔记 | 上面的日期索引，或 [每日知识入口](每日知识入口/README.md) |
 | 看知识全貌 | [knowledge-graph.md](knowledge-graph.md)（Mermaid）或 [Pages 可点击地图](https://elijah-lin-dancer.github.io/ai-daily-notes/) |
 | 看学到哪了 | [progress.md](progress.md) |
 | 了解仓库约定 | [RULES.md](RULES.md) |
@@ -33,12 +33,14 @@ ai-daily-notes/
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源
 ├── knowledge-graph.svg    # 知识架构图 · SVG（本页封面图）
 ├── docs/index.html        # GitHub Pages：可点击的知识地图
-└── daily/
-    └── 2026-12-27/
-        ├── README.md
-        ├── 01-什么是大模型.md
-        ├── 02-番外-参数与MoE与注意力.md
-        └── 03-问答记录-参数与MoE.md
+└── 每日知识入口/
+    ├── README.md          # 入口页：最新一期 + 按月索引
+    └── 2026-12/
+        └── 2026-12-27/
+            ├── README.md
+            ├── 01-什么是大模型.md
+            ├── 02-番外-参数与MoE与注意力.md
+            └── 03-问答记录-参数与MoE.md
 ```
 
 ---

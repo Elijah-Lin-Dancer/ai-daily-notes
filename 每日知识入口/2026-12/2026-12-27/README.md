@@ -16,7 +16,7 @@
 
 - 前置：无（第 01 期）
 - 下一篇：Token（计划中）
-- 知识地图：[knowledge-graph.svg](../../knowledge-graph.svg)
+- 知识地图：[knowledge-graph.svg](../../../knowledge-graph.svg)
 
 ## 修订记录
 
