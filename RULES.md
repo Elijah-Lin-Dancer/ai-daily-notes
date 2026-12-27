@@ -10,10 +10,10 @@ ai-daily-notes/
 ├── RULES.md               # 本文件：仓库规矩
 ├── progress.md            # 学习进度（已覆盖概念清单）
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源（GitHub 直接渲染）
-├── knowledge-graph.svg    # 知识架构图 · SVG（README 封面图 / 本地可点击地图）
+├── knowledge-graph.svg    # 知识架构图 · SVG（README 封面图 / Pages 用）
 ├── .gitignore
 ├── docs/
-│   └── index.html         # 本地可点击的知识地图（Pages 已关闭）
+│   └── index.html         # GitHub Pages：可点击的知识地图
 └── 每日知识入口/
     ├── README.md          # 入口页：最新一期 + 按月索引表
     └── YYYY-MM/

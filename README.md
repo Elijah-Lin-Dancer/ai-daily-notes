@@ -2,7 +2,7 @@
 
 每天学一个 AI 概念，从零基础按知识树往下走。这个仓库是整段学习过程的存档。
 
-🧭 **可点击地图：[docs/index.html](docs/index.html)**（需下载到本地打开；仓库转私有后 GitHub Pages 已关闭）
+🧭 **[打开可点击知识地图（GitHub Pages）](https://elijah-lin-dancer.github.io/ai-daily-notes/)**
 
 ![AI 知识地图](knowledge-graph.svg)
 
@@ -19,7 +19,7 @@
 | 你想…… | 去哪 |
 |---|---|
 | 逐期读笔记 | 上面的日期索引，或 [每日知识入口](每日知识入口/README.md) |
-| 看知识全貌 | [knowledge-graph.md](knowledge-graph.md)（Mermaid）或 [docs/index.html](docs/index.html)（本地打开，节点可点击） |
+| 看知识全貌 | [knowledge-graph.md](knowledge-graph.md)（Mermaid）或 [Pages 可点击地图](https://elijah-lin-dancer.github.io/ai-daily-notes/) |
 | 看学到哪了 | [progress.md](progress.md) |
 | 了解仓库约定 | [RULES.md](RULES.md) |
 
@@ -32,7 +32,7 @@ ai-daily-notes/
 ├── progress.md            # 学习进度（已覆盖概念清单）
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源
 ├── knowledge-graph.svg    # 知识架构图 · SVG（本页封面图）
-├── docs/index.html        # 可点击的知识地图（本地打开；Pages 已关闭）
+├── docs/index.html        # GitHub Pages：可点击的知识地图
 └── 每日知识入口/
     ├── README.md          # 入口页：最新一期 + 按月索引
     └── 2026-12/
