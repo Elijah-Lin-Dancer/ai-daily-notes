@@ -119,6 +119,11 @@
 - 会改参数的只有"训练"（开发者侧）；微调并发布新版本 = 新 checkpoint，等于换了一份参数。
 - 已写入讲稿 3.2「参数什么时候会变？（训练 vs 推理）」+ 对比图 + 小结一条。
 
+### Q16. 为什么叫 Transformer、为什么叫 Expert？这样命名好处是什么？
+- **Transformer**：取自 transform（变换）。Jakob Uszkoreit 起的名——模型做的是把输入序列的表示变换成输出序列的表示；候选 AttentionNet（「不够响亮」）与 Cargonet（组件缩写）都被否；跟《变形金刚》无关。好处：说功能不绑零件（注意力机制后来改了，名字仍成立）、通用（ViT 等）、好记。
+- **Expert**：1991 年原论文《Adaptive Mixtures of Local Experts》。Mixture = 加权混合（借自统计学 mixture model）；Experts = 几个同构不同参的子网络；Local = 各管输入空间一块。比喻是专科医生会诊，导诊台（gating）决定请谁。好处：一个词说清「多子网络 + 会分化专长」，与 Mixture / gating 配成完整结构；衍生名 Switch / Mixtral / DeepSeekMoE。
+- 已写入讲稿 §11「名字的来历」（11.1 Transformer / 11.2 Expert / 11.3 与 Bus 对照）。
+
 ---
 
 ## 文件位置
@@ -126,7 +131,7 @@
 | 文件 | 内容 |
 |---|---|
 | [01-什么是大模型.md](01-什么是大模型.md) | 第 01 期讲稿（基础 + 深入 + 巩固） |
-| 本文件 | Q1–Q15 问答记录 |
+| 本文件 | Q1–Q16 问答记录 |
 
 ## 下一篇
 
