@@ -124,6 +124,12 @@
 - **Expert**：1991 年原论文《Adaptive Mixtures of Local Experts》。Mixture = 加权混合（借自统计学 mixture model）；Experts = 几个同构不同参的子网络；Local = 各管输入空间一块。比喻是专科医生会诊，导诊台（gating）决定请谁。好处：一个词说清「多子网络 + 会分化专长」，与 Mixture / gating 配成完整结构；衍生名 Switch / Mixtral / DeepSeekMoE。
 - 已写入讲稿 §11「名字的来历」（11.1 Transformer / 11.2 Expert / 11.3 与 Bus 对照）。
 
+### Q17. 「hidden dimension」的 hidden 是什么意思？从输入到输出，中间是否都叫隐藏层？
+- **hidden = 不直接露给外部**，不是保密；词源自 hidden layer / hidden state（输入层与输出层之间，外部看不到的内部表示）。hidden dimension = 隐状态向量的宽度（= hidden size = d_model），只对外部观察者隐藏，对模型自己不隐藏。
+- **边界**：tokenizer、embedding（id→7168 向量）、lm_head + softmax + 采样都算「翻译层」，不算 hidden；中间 61 层（注意力 + MoE）= **hidden layers**；层间流动的 7168 维向量 = **hidden states**。
+- 所以「隐藏层数 61」与「隐藏维度 7168」是两个不同的数；你看到的输出是采样结果，不是模型直接算出的概率。
+- 已写入讲稿 §11.4 + 图 9（从输入到输出的 hidden 边界）。
+
 ---
 
 ## 文件位置
@@ -131,7 +137,7 @@
 | 文件 | 内容 |
 |---|---|
 | [01-什么是大模型.md](01-什么是大模型.md) | 第 01 期讲稿（基础 + 深入 + 巩固） |
-| 本文件 | Q1–Q16 问答记录 |
+| 本文件 | Q1–Q17 问答记录 |
 
 ## 下一篇
 
