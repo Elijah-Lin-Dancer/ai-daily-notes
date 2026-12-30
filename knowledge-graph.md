@@ -14,7 +14,7 @@ flowchart TD
     n_attn["注意力层 Attention<br/>2026-12-27"]:::today
     n_moe["MoE 混合专家<br/>2026-12-27"]:::today
     n_router["路由 Router<br/>2026-12-27"]:::today
-    n_token["Token<br/>2026-12-28"]:::planned
+    n_token["Token<br/>2026-12-30"]:::planned
 
     n_llm --> n_param
     n_llm --> n_attn
@@ -33,7 +33,7 @@ flowchart TD
 | `n_attn` | 注意力层 Attention | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
 | `n_moe` | MoE 混合专家 | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
 | `n_router` | 路由 Router | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
-| `n_token` | Token（计划中） | 2026-12-28 | 待学 |
+| `n_token` | Token（计划中） | 2026-12-30 | 待学 |
 
 ## 怎么更新
 
