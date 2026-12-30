@@ -154,7 +154,7 @@ ai-daily-notes/
 
 ## 9. Commit 规范
 
-- 新的一天：`add: 2026-12-28 Token`
+- 新的一天：`add: YYYY-MM-DD 主题`（如 `add: 2026-12-30 Token`）
 - 补充 / 修正：`update: ...` / `fix: ...`
 - 初始化：`init: ...`
 - **一次 commit 只做一天**，不把多天混在一次提交里。
