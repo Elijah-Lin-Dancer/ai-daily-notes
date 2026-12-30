@@ -33,7 +33,9 @@ ai-daily-notes/
 ├── RULES.md               # 仓库规矩：目录结构、文件命名、笔记格式、知识图规则、每日流程
 ├── progress.md            # 学习进度：已覆盖的概念清单 + 下一篇计划（避免重复讲）
 ├── checkin.md             # 学习打卡表：从建仓第一天起按天记（依据 commit + 当天目录）
-├── checkin.svg            # 打卡月历图（checkin.md 引用）：绿=打卡 / 灰=未学
+├── checkin/               # 打卡月历图：一月一张、一月一风格（checkin.md 引用）
+│   ├── 2026-12.svg        # 2026-12 · 冬夜初雪
+│   └── 2027-01.svg        # 2027-01 · 新年晨光（预建）
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源码：节点 = 概念，GitHub 上直接渲染
 ├── knowledge-graph.svg    # 知识架构图 · SVG 版：本页封面图，节点可点击（Pages / 本地）
 ├── docs/index.html        # GitHub Pages 入口：可点击的知识地图页面
