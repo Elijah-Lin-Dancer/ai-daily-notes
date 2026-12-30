@@ -10,6 +10,7 @@ ai-daily-notes/
 ├── RULES.md               # 本文件：仓库规矩
 ├── progress.md            # 学习进度（已覆盖概念清单）
 ├── checkin.md             # 学习打卡表：从建仓第一天起按天记（依据 commit + 当天目录）
+├── checkin.svg            # 打卡月历图（checkin.md 引用）：绿=打卡 / 灰=未学 / 淡=建仓前
 ├── knowledge-graph.md     # 知识架构图 · Mermaid 源（GitHub 直接渲染）
 ├── knowledge-graph.svg    # 知识架构图 · SVG（README 封面图 / Pages 用）
 ├── .gitignore
@@ -184,7 +185,7 @@ ai-daily-notes/
 7. 同步 `knowledge-graph.svg` 与 `docs/index.html`
 8. 更新 `每日知识入口/README.md`：最新一期 + 月度索引表加当天一行
 9. 更新根 `README.md` 日期索引表（倒序，最新在上）
-10. 更新根 `checkin.md` 当天一行（学习内容 + 当天 commit；规则见 §12）
+10. 更新根 `checkin.md` 当天一行 + 同步 `checkin.svg` 月历图（规则见 §12）
 11. 确认 `00-草稿-对话原文.md` 已完整保留（**不删**）；commit + push
 
 ## 9. Commit 规范
@@ -218,3 +219,4 @@ ai-daily-notes/
 - **本表这次提交不计入「当天学习的 commit」**（写表时注明「不含本表这次提交」）。
 - 顶部「总览」：起算日、已打卡 / 已过天数、最长连续、已完成期数——随表同步。
 - 更新时机：每天学完（收期）时补当天一行；漏了就下次按 `git log` 补记。**历史行的事实不改写**，补细节可写进「学习内容」列。
+- **配图**：根目录 `checkin.svg`（月历式打卡图）——绿 = 打卡（小字 = 当天 commit 数）、灰虚线 = 未学、淡 = 建仓前、虚线空心 = 还没到。**改 `checkin.md` 必须同步改这张图**（日期、状态、commit 数）。

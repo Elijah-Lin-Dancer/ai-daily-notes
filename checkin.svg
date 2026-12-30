@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 526" width="560" height="526" role="img" aria-label="2026 年 12 月学习打卡月历：27、28、30 日打卡，29 日未学">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+      .title{font-size:20px;font-weight:700;fill:#111827}
+      .sub{font-size:12px;fill:#6b7280}
+      .badge{font-size:13px;font-weight:700;fill:#065f46}
+      .wd{font-size:12px;fill:#9ca3af}
+      .d{font-size:17px;font-weight:700}
+      .sm{font-size:9px}
+      .leg{font-size:11.5px;fill:#4b5563}
+      .stat{font-size:12.5px;fill:#374151}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="526" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <text class="t title" x="32" y="44">学习打卡 · 2026 年 12 月</text>
+  <text class="t sub" x="32" y="66">从 2026-12-27 建仓第一天起记 · 打卡只认当天 commit · 绿格小字 = 当天 commit 数</text>
+  <rect x="410" y="26" width="118" height="28" rx="14" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text class="t badge" x="469" y="45" text-anchor="middle">已打卡 3 / 4 天</text>
+  <text class="t wd" x="88" y="114" text-anchor="middle">日</text>
+  <text class="t wd" x="152" y="114" text-anchor="middle">一</text>
+  <text class="t wd" x="216" y="114" text-anchor="middle">二</text>
+  <text class="t wd" x="280" y="114" text-anchor="middle">三</text>
+  <text class="t wd" x="344" y="114" text-anchor="middle">四</text>
+  <text class="t wd" x="408" y="114" text-anchor="middle">五</text>
+  <text class="t wd" x="472" y="114" text-anchor="middle">六</text>
+  <rect x="188" y="128" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="216" y="160" text-anchor="middle" fill="#d1d5db">1</text>
+  <rect x="252" y="128" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="280" y="160" text-anchor="middle" fill="#d1d5db">2</text>
+  <rect x="316" y="128" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="344" y="160" text-anchor="middle" fill="#d1d5db">3</text>
+  <rect x="380" y="128" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="408" y="160" text-anchor="middle" fill="#d1d5db">4</text>
+  <rect x="444" y="128" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="472" y="160" text-anchor="middle" fill="#d1d5db">5</text>
+  <rect x="60" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="88" y="224" text-anchor="middle" fill="#d1d5db">6</text>
+  <rect x="124" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="152" y="224" text-anchor="middle" fill="#d1d5db">7</text>
+  <rect x="188" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="216" y="224" text-anchor="middle" fill="#d1d5db">8</text>
+  <rect x="252" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="280" y="224" text-anchor="middle" fill="#d1d5db">9</text>
+  <rect x="316" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="344" y="224" text-anchor="middle" fill="#d1d5db">10</text>
+  <rect x="380" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="408" y="224" text-anchor="middle" fill="#d1d5db">11</text>
+  <rect x="444" y="192" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="472" y="224" text-anchor="middle" fill="#d1d5db">12</text>
+  <rect x="60" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="88" y="288" text-anchor="middle" fill="#d1d5db">13</text>
+  <rect x="124" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="152" y="288" text-anchor="middle" fill="#d1d5db">14</text>
+  <rect x="188" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="216" y="288" text-anchor="middle" fill="#d1d5db">15</text>
+  <rect x="252" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="280" y="288" text-anchor="middle" fill="#d1d5db">16</text>
+  <rect x="316" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="344" y="288" text-anchor="middle" fill="#d1d5db">17</text>
+  <rect x="380" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="408" y="288" text-anchor="middle" fill="#d1d5db">18</text>
+  <rect x="444" y="256" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="472" y="288" text-anchor="middle" fill="#d1d5db">19</text>
+  <rect x="60" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="88" y="352" text-anchor="middle" fill="#d1d5db">20</text>
+  <rect x="124" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="152" y="352" text-anchor="middle" fill="#d1d5db">21</text>
+  <rect x="188" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="216" y="352" text-anchor="middle" fill="#d1d5db">22</text>
+  <rect x="252" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="280" y="352" text-anchor="middle" fill="#d1d5db">23</text>
+  <rect x="316" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="344" y="352" text-anchor="middle" fill="#d1d5db">24</text>
+  <rect x="380" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="408" y="352" text-anchor="middle" fill="#d1d5db">25</text>
+  <rect x="444" y="320" width="56" height="56" rx="10" fill="#fcfcfd" stroke="#f1f5f9"/>
+  <text class="t d" x="472" y="352" text-anchor="middle" fill="#d1d5db">26</text>
+  <rect x="60" y="384" width="56" height="56" rx="10" fill="url(#g)" stroke="#059669"/>
+  <text class="t d" x="88" y="410" text-anchor="middle" fill="#ffffff">27</text>
+  <text class="t sm" x="88" y="426" text-anchor="middle" fill="#d1fae5">11 commit</text>
+  <rect x="124" y="384" width="56" height="56" rx="10" fill="url(#g)" stroke="#059669"/>
+  <text class="t d" x="152" y="410" text-anchor="middle" fill="#ffffff">28</text>
+  <text class="t sm" x="152" y="426" text-anchor="middle" fill="#d1fae5">13 commit</text>
+  <rect x="188" y="384" width="56" height="56" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+  <text class="t d" x="216" y="410" text-anchor="middle" fill="#94a3b8">29</text>
+  <text class="t sm" x="216" y="426" text-anchor="middle" fill="#94a3b8">未学</text>
+  <rect x="252" y="384" width="56" height="56" rx="10" fill="url(#g)" stroke="#059669"/>
+  <text class="t d" x="280" y="410" text-anchor="middle" fill="#ffffff">30</text>
+  <text class="t sm" x="280" y="426" text-anchor="middle" fill="#d1fae5">26 commit</text>
+  <rect x="316" y="384" width="56" height="56" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-dasharray="4 3"/>
+  <text class="t d" x="344" y="410" text-anchor="middle" fill="#cbd5e1">31</text>
+  <text class="t stat" x="60" y="468">已打卡 3 / 4 天　·　最长连续 2 天　·　已完成 2 期</text>
+  <rect x="60" y="487" width="14" height="14" rx="4" fill="url(#g)" stroke="#059669"/>
+  <text class="t leg" x="80" y="498">打卡</text>
+  <rect x="122" y="487" width="14" height="14" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+  <text class="t leg" x="142" y="498">未学</text>
+  <rect x="186" y="487" width="14" height="14" rx="4" fill="#fcfcfd" stroke="#e5e7eb"/>
+  <text class="t leg" x="206" y="498">建仓前</text>
+  <rect x="256" y="487" width="14" height="14" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-dasharray="3 3"/>
+  <text class="t leg" x="276" y="498">未到</text>
+</svg>
