@@ -9,12 +9,13 @@ flowchart TD
     classDef learned fill:#d1fae5,stroke:#10b981,color:#065f46,stroke-width:1.5px
     classDef planned fill:#f9fafb,stroke:#9ca3af,color:#6b7280,stroke-dasharray:5 5
 
-    n_llm["什么是大模型<br/>2026-12-27"]:::today
-    n_param["参数 / 权重 / 偏置<br/>2026-12-27"]:::today
-    n_attn["注意力层 Attention<br/>2026-12-27"]:::today
-    n_moe["MoE 混合专家<br/>2026-12-27"]:::today
-    n_router["路由 Router<br/>2026-12-27"]:::today
-    n_token["Token<br/>2026-12-30"]:::planned
+    n_llm["什么是大模型<br/>2026-12-27"]:::learned
+    n_param["参数 / 权重 / 偏置<br/>2026-12-27"]:::learned
+    n_attn["注意力层 Attention<br/>2026-12-27"]:::learned
+    n_moe["MoE 混合专家<br/>2026-12-27"]:::learned
+    n_router["路由 Router<br/>2026-12-27"]:::learned
+    n_token["Token<br/>2026-12-30"]:::today
+    n_bpe["BPE 分词<br/>2026-12-30"]:::today
 
     n_llm --> n_param
     n_llm --> n_attn
@@ -22,6 +23,7 @@ flowchart TD
     n_param --> n_moe
     n_moe --> n_router
     n_attn -.-> n_moe
+    n_token --> n_bpe
 ```
 
 ## 节点 → 笔记对照
@@ -33,7 +35,8 @@ flowchart TD
 | `n_attn` | 注意力层 Attention | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
 | `n_moe` | MoE 混合专家 | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
 | `n_router` | 路由 Router | 2026-12-27 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-27/01-什么是大模型.md) |
-| `n_token` | Token（计划中） | 2026-12-30 | 待学 |
+| `n_token` | Token | 2026-12-30 | [01 讲稿](每日知识入口/2026-12/2026-12-30/01-什么是Token.md) |
+| `n_bpe` | BPE 分词 / 词表 | 2026-12-30 | [01 讲稿 · 深入](每日知识入口/2026-12/2026-12-30/01-什么是Token.md) |
 
 ## 怎么更新
 

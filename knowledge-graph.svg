@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="AI 知识地图：什么是大模型 → 参数 / 注意力层 / Token；参数 → MoE → 路由">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="AI 知识地图：什么是大模型 → 参数 / 注意力层 / Token → BPE；参数 → MoE → 路由">
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
@@ -20,7 +20,7 @@
   <rect x="0" y="0" width="720" height="560" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
   <text class="title" x="40" y="52">AI 知识地图</text>
   <text class="sub" x="40" y="74">节点 = 概念 · 第二行 = 学习日期 · 实线 = 前置依赖 · 虚线 = 相关/延伸</text>
-  <text class="sub" x="680" y="52" text-anchor="end">第 01 期 · 2026-12-27</text>
+  <text class="sub" x="680" y="52" text-anchor="end">第 02 期 · 2026-12-30</text>
 
   <!-- edges -->
   <path class="edge" d="M330 158 C 290 178 180 172 130 193"/>
@@ -29,56 +29,68 @@
   <path class="edge" d="M130 254 V303"/>
   <path class="edge" d="M130 364 V413"/>
   <path class="edge-dash" d="M272 225 C 240 236 232 300 218 333"/>
+  <path class="edge" d="M590 254 V303"/>
 
   <!-- n_llm -->
   <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
-      <rect class="box-today" x="272" y="100" width="176" height="58" rx="10"/>
-      <text class="name" x="360" y="126" text-anchor="middle" fill="#78350f">什么是大模型</text>
-      <text class="date" x="360" y="145" text-anchor="middle" fill="#92400e">2026-12-27</text>
+      <rect class="box-learned" x="272" y="100" width="176" height="58" rx="10"/>
+      <text class="name" x="360" y="126" text-anchor="middle" fill="#065f46">什么是大模型</text>
+      <text class="date" x="360" y="145" text-anchor="middle" fill="#047857">2026-12-27</text>
     </g>
   </a>
 
   <!-- n_param -->
   <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
-      <rect class="box-today" x="42" y="196" width="176" height="58" rx="10"/>
-      <text class="name" x="130" y="222" text-anchor="middle" fill="#78350f">参数 / 权重 / 偏置</text>
-      <text class="date" x="130" y="241" text-anchor="middle" fill="#92400e">2026-12-27</text>
+      <rect class="box-learned" x="42" y="196" width="176" height="58" rx="10"/>
+      <text class="name" x="130" y="222" text-anchor="middle" fill="#065f46">参数 / 权重 / 偏置</text>
+      <text class="date" x="130" y="241" text-anchor="middle" fill="#047857">2026-12-27</text>
     </g>
   </a>
 
   <!-- n_attn -->
   <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
-      <rect class="box-today" x="272" y="196" width="176" height="58" rx="10"/>
-      <text class="name" x="360" y="222" text-anchor="middle" fill="#78350f">注意力层 Attention</text>
-      <text class="date" x="360" y="241" text-anchor="middle" fill="#92400e">2026-12-27</text>
+      <rect class="box-learned" x="272" y="196" width="176" height="58" rx="10"/>
+      <text class="name" x="360" y="222" text-anchor="middle" fill="#065f46">注意力层 Attention</text>
+      <text class="date" x="360" y="241" text-anchor="middle" fill="#047857">2026-12-27</text>
     </g>
   </a>
 
-  <!-- n_token (planned) -->
-  <g>
-    <rect class="box-planned" x="502" y="196" width="176" height="58" rx="10"/>
-    <text class="name" x="590" y="222" text-anchor="middle" fill="#6b7280">Token</text>
-    <text class="date" x="590" y="241" text-anchor="middle" fill="#9ca3af">2026-12-30 · 待学</text>
-  </g>
+  <!-- n_token (today) -->
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-30/01-什么是Token.md">
+    <g>
+      <rect class="box-today" x="502" y="196" width="176" height="58" rx="10"/>
+      <text class="name" x="590" y="222" text-anchor="middle" fill="#78350f">Token</text>
+      <text class="date" x="590" y="241" text-anchor="middle" fill="#92400e">2026-12-30</text>
+    </g>
+  </a>
 
   <!-- n_moe -->
   <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
-      <rect class="box-today" x="42" y="306" width="176" height="58" rx="10"/>
-      <text class="name" x="130" y="332" text-anchor="middle" fill="#78350f">MoE 混合专家</text>
-      <text class="date" x="130" y="351" text-anchor="middle" fill="#92400e">2026-12-27</text>
+      <rect class="box-learned" x="42" y="306" width="176" height="58" rx="10"/>
+      <text class="name" x="130" y="332" text-anchor="middle" fill="#065f46">MoE 混合专家</text>
+      <text class="date" x="130" y="351" text-anchor="middle" fill="#047857">2026-12-27</text>
+    </g>
+  </a>
+
+  <!-- n_bpe (today) -->
+  <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-30/01-什么是Token.md">
+    <g>
+      <rect class="box-today" x="502" y="306" width="176" height="58" rx="10"/>
+      <text class="name" x="590" y="332" text-anchor="middle" fill="#78350f">BPE 分词</text>
+      <text class="date" x="590" y="351" text-anchor="middle" fill="#92400e">2026-12-30</text>
     </g>
   </a>
 
   <!-- n_router -->
   <a href="https://github.com/Elijah-Lin-Dancer/ai-daily-notes/blob/main/每日知识入口/2026-12/2026-12-27/01-什么是大模型.md">
     <g>
-      <rect class="box-today" x="42" y="416" width="176" height="58" rx="10"/>
-      <text class="name" x="130" y="442" text-anchor="middle" fill="#78350f">路由 Router</text>
-      <text class="date" x="130" y="461" text-anchor="middle" fill="#92400e">2026-12-27</text>
+      <rect class="box-learned" x="42" y="416" width="176" height="58" rx="10"/>
+      <text class="name" x="130" y="442" text-anchor="middle" fill="#065f46">路由 Router</text>
+      <text class="date" x="130" y="461" text-anchor="middle" fill="#047857">2026-12-27</text>
     </g>
   </a>
 
